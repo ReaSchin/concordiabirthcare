@@ -11,15 +11,20 @@ export const NAV = [
 
 export function Logo() {
   return (
-    <Link to="/" className="logo" aria-label="Harmony home">
-      <svg viewBox="0 0 48 48" className="logo__mark" aria-hidden="true">
-        <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" strokeWidth="1.4" opacity=".55" />
-        <circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" strokeWidth="1.2" opacity=".8" />
-        <path d="M28 14a10 10 0 1 0 0 20a7.6 7.6 0 1 1 0-20z" fill="currentColor" />
+    <Link to="/" className="logo" aria-label="Concordia Birth Care home">
+      <svg viewBox="0 0 64 64" className="logo__mark" aria-hidden="true">
+        {/* crescent moon, opening to the upper left */}
+        <path d="M24 12 A22 22 0 1 1 24 52 A20 20 0 0 0 24 12 Z" fill="currentColor" transform="rotate(30 32 32)" />
+        {/* small twinkling stars in the hollow of the moon */}
+        <g fill="currentColor">
+          <path className="logo__star" d="M21 18.5 Q21 23 25.5 23 Q21 23 21 27.5 Q21 23 16.5 23 Q21 23 21 18.5 Z" />
+          <path className="logo__star" d="M12 34.2 Q12 37 14.8 37 Q12 37 12 39.8 Q12 37 9.2 37 Q12 37 12 34.2 Z" />
+          <path className="logo__star" d="M31 12.6 Q31 15 33.4 15 Q31 15 31 17.4 Q31 15 28.6 15 Q31 15 31 12.6 Z" />
+        </g>
       </svg>
       <span className="logo__text">
-        Harmony
-        <small>homebirth doula · song</small>
+        <span className="rose-gold">Concordia</span>
+        <small>birth care · doula services</small>
       </span>
     </Link>
   )
