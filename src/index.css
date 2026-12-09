@@ -101,6 +101,8 @@ em { font-style: italic; color: var(--rose); }
 .grid--4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 .split { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
 .split--top { align-items: start; }
+.split--contact { grid-template-columns: .75fr 1.6fr; }
+.split--contact .form { width: 100%; margin: 0; }
 .philosophy .eyebrow { font-size: .95rem; }
 .philosophy h2 { font-size: clamp(2.5rem, 5.4vw, 4.2rem); }
 .philosophy p { font-size: clamp(1.15rem, 1.8vw, 1.32rem); line-height: 1.75; }

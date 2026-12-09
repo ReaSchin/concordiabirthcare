@@ -40,7 +40,7 @@ export default function Contact() {
         <Link to="/inquire">inquiry form</Link>.
       </PageHero>
 
-      <section className="section split split--top">
+      <section className="section split split--top split--contact">
         <div className="contact-info">
           <div className="contact-item">
             <h3>Email</h3>
