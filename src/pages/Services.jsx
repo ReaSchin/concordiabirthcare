@@ -9,7 +9,7 @@ const PACKAGES = [
     items: ['Two prenatal visits', 'On call from 37 weeks', 'Continuous labor support', 'One postpartum visit'],
   },
   {
-    name: 'Harmony',
+    name: 'Concordia',
     price: '$1,650',
     note: 'Our most chosen journey',
     featured: true,
@@ -19,7 +19,7 @@ const PACKAGES = [
     name: 'Bloom',
     price: '$2,400',
     note: 'Full-circle care',
-    items: ['Everything in Harmony', 'Placenta honoring', 'Six postpartum visits', 'Lactation check-ins', 'Family song recording'],
+    items: ['Everything in Concordia', 'Placenta honoring', 'Six postpartum visits', 'Lactation check-ins', 'Family song recording'],
   },
 ]
 

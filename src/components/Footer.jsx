@@ -9,7 +9,7 @@ export default function Footer() {
       <SoundWave className="soundwave--footer" id="wave-grad-footer" />
       <div className="footer__inner">
         <div className="footer__brand">
-          <Logo />
+          <Logo stacked />
           <p>Homebirth doula care rooted in breath, rhythm, and the oldest lullabies we know. Held in song, born at home.</p>
         </div>
         <div>
@@ -22,8 +22,7 @@ export default function Footer() {
         <div>
           <h4>Reach</h4>
           <ul>
-            <li><a href="mailto:hello@harmonydoula.example">hello@harmonydoula.example</a></li>
-            <li><a href="tel:+15555550123">(555) 555-0123</a></li>
+            <li><a href="mailto:concordiabirthcare@gmail.com">concordiabirthcare@gmail.com</a></li>
             <li>El Dorado County &amp; the Sierra Foothills</li>
           </ul>
         </div>
@@ -36,7 +35,7 @@ export default function Footer() {
         </div>
       </div>
       <p className="footer__legal">
-        © {new Date().getFullYear()} Harmony Doula · Made with love by the fireside. Doula care is not a substitute for medical care.
+        © {new Date().getFullYear()} Concordia Birth Care · Made with love by the fireside. Doula care is not a substitute for medical care.
       </p>
     </footer>
   )

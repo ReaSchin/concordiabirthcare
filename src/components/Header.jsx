@@ -9,7 +9,7 @@ export const NAV = [
   { to: '/contact', label: 'Contact' },
 ]
 
-export function Logo() {
+export function Logo({ stacked = false }) {
   return (
     <Link to="/" className="logo" aria-label="Concordia Birth Care home">
       <svg viewBox="0 0 64 64" className="logo__mark" aria-hidden="true">
@@ -24,7 +24,9 @@ export function Logo() {
       </svg>
       <span className="logo__text">
         <span className="rose-gold">Concordia</span>
-        <small>birth care · doula services</small>
+        <small className={stacked ? 'logo__tag--stacked' : undefined}>
+          {stacked ? (<><span>birth care</span><span>doula services</span></>) : 'birth care · doula services'}
+        </small>
       </span>
     </Link>
   )
